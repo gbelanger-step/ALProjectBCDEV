@@ -1,0 +1,32 @@
+{
+  "id": "f11dfa13-8a41-40bc-848e-28196accf1b8",
+  "name": "AzureEventGridIntegration",
+  "publisher": "Step Energy Services",
+  "version": "26.2.0.2",
+  "brief": "EventGrid Integration",
+  "description": "EventGrid Integration for Posted Sales Invoices",
+  "privacyStatement": "",
+  "EULA": "",
+  "help": "",
+  "url": "",
+  "logo": "",
+  "dependencies": [],
+  "screenshots": [],
+  "platform": "26.0.0.0",
+  "application": "26.0.0.0",
+  "idRanges": [
+    {
+      "from": 50190,
+      "to": 50220
+    }
+  ],
+  "resourceExposurePolicy": {
+    "allowDebugging": true,
+    "allowDownloadingSource": true,
+    "includeSourceInSymbolFile": true
+  },
+  "runtime": "15.0",
+  "features": [
+    "NoImplicitWith"
+  ]
+}
